@@ -1,0 +1,314 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Nuestro café — BRUMA | Selección, tueste propio y perfiles de sabor</title>
+<meta name="description" content="Seleccionamos café de especialidad de distintas regiones productoras y lo tostamos en pequeños lotes en Barcelona. Conoce nuestra filosofía, nuestro proceso y nuestros orígenes.">
+<!-- Dominio placeholder: actualizar canonical, og:image, sitemap.xml y robots.txt con el dominio real antes de publicar -->
+<link rel="canonical" href="https://bruma-barcelona.example/cafe.html">
+
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="BRUMA">
+<meta property="og:title" content="Nuestro café — BRUMA">
+<meta property="og:description" content="Seleccionamos, tostamos y preparamos café de especialidad en Barcelona. Descubre nuestra filosofía y nuestros orígenes.">
+<meta property="og:image" content="assets/images/og-cover.jpg">
+<meta property="og:locale" content="es_ES">
+<meta name="twitter:card" content="summary_large_image">
+
+<link rel="icon" type="image/svg+xml" href="assets/icons/favicon.svg">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<a class="skip-link" href="#main">Saltar al contenido</a>
+
+<header class="header">
+  <div class="container header__bar">
+    <a class="header__logo" href="index.html">BRUMA</a>
+
+    <nav class="header__nav" aria-label="Navegación principal">
+      <a class="t-nav" href="index.html">Inicio</a>
+      <a class="t-nav" href="cafe.html" aria-current="page">Café</a>
+      <a class="t-nav" href="carta.html">Carta</a>
+      <a class="t-nav" href="tienda.html">Tienda</a>
+      <a class="t-nav" href="nosotros.html">Nosotros</a>
+      <a class="t-nav" href="visitanos.html">Visítanos</a>
+    </nav>
+
+    <div class="header__actions">
+      <a class="icon-btn" href="tienda.html" aria-label="Ver carrito">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true">
+          <path d="M6 8h12l-1 12H7L6 8Z" stroke-linejoin="round"/>
+          <path d="M9 8V6a3 3 0 0 1 6 0v2" stroke-linecap="round"/>
+        </svg>
+      </a>
+      <button class="icon-btn menu-toggle" type="button" data-menu-open aria-expanded="false" aria-controls="mobile-menu" aria-label="Abrir menú">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true">
+          <path d="M4 7h16M4 12h16M4 17h16" stroke-linecap="round"/>
+        </svg>
+      </button>
+    </div>
+  </div>
+</header>
+
+<div class="mobile-menu" id="mobile-menu">
+  <button class="icon-btn mobile-menu__close" type="button" data-menu-close aria-label="Cerrar menú">
+    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true">
+      <path d="M6 6l12 12M18 6L6 18" stroke-linecap="round"/>
+    </svg>
+  </button>
+  <nav class="mobile-menu__list" aria-label="Navegación móvil">
+    <a href="index.html">Inicio</a>
+    <a href="cafe.html" aria-current="page">Café</a>
+    <a href="carta.html">Carta</a>
+    <a href="tienda.html">Tienda</a>
+    <a href="nosotros.html">Nosotros</a>
+    <a href="visitanos.html">Visítanos</a>
+  </nav>
+</div>
+
+<main id="main">
+
+  <!-- HERO DE PÁGINA -->
+  <section class="hero hero--page">
+    <div class="hero__media">
+      <div class="photo">
+        <img src="assets/images/roastery-wide.jpg" alt="Obrador de tueste de BRUMA, con la tostadora y sacos de café verde" loading="eager">
+      </div>
+    </div>
+    <div class="hero__scrim" aria-hidden="true"></div>
+    <div class="hero__content">
+      <span class="t-label section__kicker">Nuestro café</span>
+      <h1 class="t-display">Café con origen.</h1>
+      <p class="t-body-lg t-muted hero__sub">
+        Seleccionamos lotes de especialidad y los tostamos nosotros mismos, en pequeños lotes,
+        aquí en Barcelona.
+      </p>
+      <div class="hero__actions">
+        <a class="btn btn--primary" href="tienda.html">Comprar café en grano</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- FILOSOFÍA -->
+  <section class="section intro">
+    <div class="container grid-12">
+      <h2 class="t-display intro__title" data-reveal>El café como<br>ritual.</h2>
+      <p class="t-body-lg t-muted intro__text" data-reveal>
+        No perseguimos la producción en masa ni las tendencias. Trabajamos con productores que
+        cuidan cada cosecha, y con ese mismo cuidado tostamos y servimos cada taza. No es
+        sofisticación por sofisticación: es hacer bien una cosa, sin prisa.
+      </p>
+    </div>
+  </section>
+
+  <!-- PROCESO: 01 SELECCIONAMOS -->
+  <section class="section">
+    <div class="container">
+      <div class="feature-block process-step">
+        <div class="feature-block__media media-zoom" data-reveal>
+          <div class="placeholder" style="--ratio:4/5;">
+            <p class="t-label placeholder__label">Imagen: sacos de café verde de origen — pendiente</p>
+          </div>
+        </div>
+        <div class="feature-block__body" data-reveal>
+          <span class="t-label section__kicker process-step__number">01 · Origen</span>
+          <h2 class="t-display">Seleccionamos</h2>
+          <p class="t-body-lg t-muted">
+            Elegimos lotes de especialidad de regiones productoras concretas — Colombia, Etiopía,
+            Brasil — priorizando trazabilidad y relación directa con quien cultiva. Cada lote se
+            cata antes de decidir si entra en nuestra carta.
+          </p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- PROCESO: 02 TOSTAMOS -->
+  <section class="section section--sand">
+    <div class="container">
+      <div class="feature-block feature-block--reverse process-step">
+        <div class="feature-block__media media-zoom" data-reveal>
+          <div class="photo" style="--ratio:4/5;">
+            <img src="assets/images/roaster-action.jpg" alt="Tostadora de café BRUMA en funcionamiento" loading="lazy">
+          </div>
+        </div>
+        <div class="feature-block__body" data-reveal>
+          <span class="t-label section__kicker process-step__number">02 · Tueste</span>
+          <h2 class="t-display">Tostamos</h2>
+          <p class="t-body-lg t-muted">
+            Tostamos en pequeños lotes en nuestro obrador de Barcelona, ajustando cada curva de
+            tueste al origen y al proceso del grano — lavado, natural o honey — para que su perfil
+            de sabor se exprese con claridad en la taza.
+          </p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- PROCESO: 03 PREPARAMOS -->
+  <section class="section">
+    <div class="container">
+      <div class="feature-block process-step">
+        <div class="feature-block__media media-zoom" data-reveal>
+          <div class="placeholder" style="--ratio:4/5;">
+            <p class="t-label placeholder__label">Imagen: barista preparando un V60 — pendiente</p>
+          </div>
+        </div>
+        <div class="feature-block__body" data-reveal>
+          <span class="t-label section__kicker process-step__number">03 · Extracción</span>
+          <h2 class="t-display">Preparamos</h2>
+          <p class="t-body-lg t-muted">
+            En barra trabajamos tanto espresso como métodos de filtro — V60, batch brew, aeropress.
+            Cada receta se ajusta al lote que tenemos delante: la extracción es una decisión, no un
+            trámite.
+          </p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- PROCESO: 04 DISFRUTAMOS -->
+  <section class="section section--sand">
+    <div class="container">
+      <div class="visual-break media-zoom process-step" data-reveal>
+        <div class="photo">
+          <img src="assets/images/space-wide.jpg" alt="Mesa de roble en la sala de BRUMA con luz de mañana" loading="lazy">
+        </div>
+        <div class="visual-break__caption">
+          <div class="caption-chip">
+            <span class="t-label section__kicker process-step__number">04 · Ritual</span>
+            <h2 class="t-display" style="margin:0;">Disfrutamos</h2>
+          </div>
+        </div>
+      </div>
+      <p class="t-body-lg t-muted" style="max-width:60ch; margin-top:32px;" data-reveal>
+        Todo lo anterior existe para un solo momento: el de sentarse, bajar el ritmo y
+        disfrutar la taza. Sin prisa — esa es, al final, toda la propuesta de BRUMA.
+      </p>
+    </div>
+  </section>
+
+  <!-- ORÍGENES -->
+  <section class="section">
+    <div class="container">
+      <div class="section__header" data-reveal>
+        <span class="t-label section__kicker">Nuestros orígenes</span>
+        <h2 class="t-display section__title">De la finca a la taza.</h2>
+      </div>
+
+      <div class="coffee-feature-list">
+        <article class="coffee-feature" data-reveal>
+          <div class="coffee-feature__media media-zoom">
+            <div class="photo"><img src="assets/images/product-house-blend.jpg" alt="Bolsa de café BRUMA House Blend" loading="lazy"></div>
+          </div>
+          <div>
+            <span class="t-label coffee-feature__origin">Blend de la casa</span>
+            <h3 class="t-headline">BRUMA House Blend</h3>
+          </div>
+          <a class="t-nav link-underline coffee-feature__link" href="tienda.html">Ver en tienda</a>
+        </article>
+
+        <article class="coffee-feature" data-reveal>
+          <div class="coffee-feature__media media-zoom">
+            <div class="photo"><img src="assets/images/product-colombia.jpg" alt="Bolsa de café BRUMA de origen Colombia" loading="lazy"></div>
+          </div>
+          <div>
+            <span class="t-label coffee-feature__origin">Origen único · Colombia</span>
+            <h3 class="t-headline">Colombia</h3>
+          </div>
+          <a class="t-nav link-underline coffee-feature__link" href="tienda.html">Ver en tienda</a>
+        </article>
+
+        <article class="coffee-feature" data-reveal>
+          <div class="coffee-feature__media media-zoom">
+            <div class="photo"><img src="assets/images/product-ethiopia.jpg" alt="Bolsa de café BRUMA de origen Ethiopia" loading="lazy"></div>
+          </div>
+          <div>
+            <span class="t-label coffee-feature__origin">Origen único · Etiopía</span>
+            <h3 class="t-headline">Ethiopia</h3>
+          </div>
+          <a class="t-nav link-underline coffee-feature__link" href="tienda.html">Ver en tienda</a>
+        </article>
+
+        <article class="coffee-feature" data-reveal>
+          <div class="coffee-feature__media media-zoom">
+            <div class="photo"><img src="assets/images/product-brazil.jpg" alt="Bolsa de café BRUMA de origen Brasil" loading="lazy"></div>
+          </div>
+          <div>
+            <span class="t-label coffee-feature__origin">Origen único · Brasil</span>
+            <h3 class="t-headline">Brazil</h3>
+          </div>
+          <a class="t-nav link-underline coffee-feature__link" href="tienda.html">Ver en tienda</a>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- PERFILES DE SABOR -->
+  <section class="section section--sand">
+    <div class="container">
+      <blockquote class="editorial-quote" data-reveal>
+        <p class="t-editorial">
+          «Cada origen tiene su propio carácter — cítrico y floral en Etiopía, dulce y equilibrado
+          en Colombia, con cuerpo y notas a chocolate en Brasil. No buscamos un único perfil:
+          buscamos que cada lote hable con su propia voz.»
+        </p>
+      </blockquote>
+    </div>
+  </section>
+
+  <!-- CTA FINAL -->
+  <section class="section section--espresso">
+    <div class="container cta-band">
+      <span class="t-label section__kicker">¿Listo para probarlo?</span>
+      <h2 class="t-display cta-band__title">Llévate BRUMA a casa.</h2>
+      <p class="t-body-lg cta-band__text">
+        Café en grano, recién tostado en Barcelona, listo para tu método de preparación favorito.
+      </p>
+      <div class="cta-band__actions">
+        <a class="btn btn--on-dark" href="tienda.html">Ir a la tienda</a>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="footer">
+  <div class="container">
+    <div class="grid-12">
+      <div style="grid-column: 1 / -1;">
+        <p class="footer__brand">BRUMA</p>
+        <p class="t-label t-muted footer__descriptor">Specialty Coffee · Barcelona</p>
+        <p class="t-editorial footer__claim">El café, sin prisa.</p>
+        <p class="t-label t-muted" style="margin-top:12px;">BRUMA — Specialty Coffee Concept</p>
+      </div>
+    </div>
+
+    <div class="grid-12" style="margin-top:56px;">
+      <div style="grid-column: 1 / -1;">
+        <p class="t-label footer__col-title">Navegación</p>
+        <nav class="footer__links" aria-label="Enlaces del pie de página">
+          <a class="link-underline t-body-md" href="cafe.html">Nuestro café</a>
+          <a class="link-underline t-body-md" href="carta.html">Carta</a>
+          <a class="link-underline t-body-md" href="tienda.html">Tienda</a>
+          <a class="link-underline t-body-md" href="nosotros.html">Nosotros</a>
+          <a class="link-underline t-body-md" href="visitanos.html">Visítanos</a>
+        </nav>
+      </div>
+    </div>
+
+    <div class="footer__bottom">
+      <p class="t-body-md">© 2026 BRUMA Barcelona. El café, sin prisa.</p>
+      <nav aria-label="Enlaces legales y contacto">
+        <span class="t-body-md t-muted" style="margin-right:20px;">Instagram · Próximamente</span>
+        <span class="t-body-md t-muted" style="margin-right:20px;">Contacto · Próximamente</span>
+        <a class="link-underline t-body-md" href="proyecto.html">El proyecto</a>
+      </nav>
+    </div>
+  </div>
+</footer>
+
+<script src="js/script.js"></script>
+</body>
+</html>

@@ -1,0 +1,351 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>BRUMA — Café de especialidad tostado en Barcelona</title>
+<meta name="description" content="BRUMA es una cafetería de especialidad y microtostador en Barcelona. Café en grano de origen único, tostado en pequeños lotes. El café, sin prisa.">
+<!-- Dominio placeholder: actualizar canonical, og:image, sitemap.xml y robots.txt con el dominio real antes de publicar -->
+<link rel="canonical" href="https://bruma-barcelona.example/">
+
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="BRUMA">
+<meta property="og:title" content="BRUMA — El café, sin prisa.">
+<meta property="og:description" content="Café de especialidad tostado en pequeños lotes en Barcelona. Descubre nuestros orígenes, nuestra carta y nuestro espacio.">
+<meta property="og:image" content="assets/images/og-cover.jpg">
+<meta property="og:locale" content="es_ES">
+<meta name="twitter:card" content="summary_large_image">
+
+<link rel="icon" type="image/svg+xml" href="assets/icons/favicon.svg">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<a class="skip-link" href="#main">Saltar al contenido</a>
+
+<header class="header">
+  <div class="container header__bar">
+    <a class="header__logo" href="index.html">BRUMA</a>
+
+    <nav class="header__nav" aria-label="Navegación principal">
+      <a class="t-nav" href="index.html" aria-current="page">Inicio</a>
+      <a class="t-nav" href="cafe.html">Café</a>
+      <a class="t-nav" href="carta.html">Carta</a>
+      <a class="t-nav" href="tienda.html">Tienda</a>
+      <a class="t-nav" href="nosotros.html">Nosotros</a>
+      <a class="t-nav" href="visitanos.html">Visítanos</a>
+    </nav>
+
+    <div class="header__actions">
+      <a class="icon-btn" href="tienda.html" aria-label="Ver carrito">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true">
+          <path d="M6 8h12l-1 12H7L6 8Z" stroke-linejoin="round"/>
+          <path d="M9 8V6a3 3 0 0 1 6 0v2" stroke-linecap="round"/>
+        </svg>
+      </a>
+      <button class="icon-btn menu-toggle" type="button" data-menu-open aria-expanded="false" aria-controls="mobile-menu" aria-label="Abrir menú">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true">
+          <path d="M4 7h16M4 12h16M4 17h16" stroke-linecap="round"/>
+        </svg>
+      </button>
+    </div>
+  </div>
+</header>
+
+<div class="mobile-menu" id="mobile-menu">
+  <button class="icon-btn mobile-menu__close" type="button" data-menu-close aria-label="Cerrar menú">
+    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true">
+      <path d="M6 6l12 12M18 6L6 18" stroke-linecap="round"/>
+    </svg>
+  </button>
+  <nav class="mobile-menu__list" aria-label="Navegación móvil">
+    <a href="index.html" aria-current="page">Inicio</a>
+    <a href="cafe.html">Café</a>
+    <a href="carta.html">Carta</a>
+    <a href="tienda.html">Tienda</a>
+    <a href="nosotros.html">Nosotros</a>
+    <a href="visitanos.html">Visítanos</a>
+  </nav>
+</div>
+
+<main id="main">
+
+  <!-- HERO -->
+  <section class="hero">
+    <div class="hero__media">
+      <div class="photo">
+        <img src="assets/images/home-hero-interior.jpg" srcset="assets/images/home-hero-interior-mobile.jpg 750w, assets/images/home-hero-interior.jpg 2400w" sizes="100vw" alt="Interior de BRUMA con grandes ventanales, mesas de roble y luz natural de mañana" loading="eager">
+      </div>
+    </div>
+    <div class="hero__scrim" aria-hidden="true"></div>
+    <div class="hero__content">
+      <h1 class="t-hero">BRUMA</h1>
+      <p class="t-editorial hero__tagline">El café, sin prisa.</p>
+      <p class="t-body-md t-muted hero__sub">Café de especialidad tostado en Barcelona.</p>
+      <div class="hero__actions">
+        <a class="btn btn--primary" href="cafe.html">Descubrir nuestro café</a>
+        <a class="btn btn--secondary" href="carta.html">Ver la carta</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- INTRO -->
+  <section class="section intro">
+    <div class="container grid-12">
+      <h2 class="t-display intro__title" data-reveal>Café para<br>quedarse.</h2>
+      <p class="t-body-lg t-muted intro__text" data-reveal>
+        Creemos en el ritual: en el tiempo que toma seleccionar, tostar y preparar una taza perfecta.
+        Nuestro espacio en Barcelona está pensado para bajar el ritmo — un lugar donde el ruido se
+        desvanece y el sabor toma el protagonismo.
+      </p>
+    </div>
+  </section>
+
+  <!-- NUESTRO CAFÉ -->
+  <section class="section section--sand">
+    <div class="container">
+      <div class="feature-block">
+        <div class="feature-block__media media-zoom" data-reveal>
+          <div class="photo" style="--ratio:4/5;">
+            <img src="assets/images/roaster-action.jpg" alt="Tostadora de café BRUMA en pleno proceso de tueste" loading="lazy">
+          </div>
+        </div>
+        <div class="feature-block__body" data-reveal>
+          <span class="t-label section__kicker">Nuestro café</span>
+          <h2 class="t-display">Tostamos nuestro propio café.</h2>
+          <p class="t-body-lg t-muted">
+            Seleccionamos cafés de especialidad de distintas regiones productoras y los tostamos
+            en pequeños lotes aquí, en Barcelona — cuidando cada perfil de sabor desde el origen
+            hasta la taza.
+          </p>
+          <a class="btn btn--primary" href="cafe.html">Conoce nuestro café</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CAFÉS DESTACADOS -->
+  <section class="section">
+    <div class="container">
+      <div class="section__header" data-reveal>
+        <span class="t-label section__kicker">Selección actual</span>
+        <h2 class="t-display section__title">Cafés destacados</h2>
+      </div>
+
+      <div class="coffee-feature-list">
+        <article class="coffee-feature" data-reveal>
+          <div class="coffee-feature__media media-zoom">
+            <div class="photo">
+              <img src="assets/images/product-house-blend.jpg" alt="Bolsa de café BRUMA House Blend" loading="lazy">
+            </div>
+          </div>
+          <div>
+            <span class="t-label coffee-feature__origin">Blend de la casa</span>
+            <h3 class="t-headline">BRUMA House Blend</h3>
+          </div>
+          <a class="t-nav link-underline coffee-feature__link" href="cafe.html">Descubrir</a>
+        </article>
+
+        <article class="coffee-feature" data-reveal>
+          <div class="coffee-feature__media media-zoom">
+            <div class="photo">
+              <img src="assets/images/product-colombia.jpg" alt="Bolsa de café BRUMA de origen Colombia" loading="lazy">
+            </div>
+          </div>
+          <div>
+            <span class="t-label coffee-feature__origin">Origen único · Colombia</span>
+            <h3 class="t-headline">Colombia</h3>
+          </div>
+          <a class="t-nav link-underline coffee-feature__link" href="cafe.html">Descubrir</a>
+        </article>
+
+        <article class="coffee-feature" data-reveal>
+          <div class="coffee-feature__media media-zoom">
+            <div class="photo">
+              <img src="assets/images/product-ethiopia.jpg" alt="Bolsa de café BRUMA de origen Ethiopia" loading="lazy">
+            </div>
+          </div>
+          <div>
+            <span class="t-label coffee-feature__origin">Origen único · Etiopía</span>
+            <h3 class="t-headline">Ethiopia</h3>
+          </div>
+          <a class="t-nav link-underline coffee-feature__link" href="cafe.html">Descubrir</a>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- EL ESPACIO -->
+  <section class="section section--sand">
+    <div class="container">
+      <div class="visual-break media-zoom" data-reveal>
+        <div class="photo">
+          <img src="assets/images/space-wide.jpg" alt="Sala de BRUMA con ventanales, mesas de roble y textura de piedra caliza" loading="lazy">
+        </div>
+        <div class="visual-break__caption">
+          <div class="caption-chip">
+            <span class="t-label section__kicker">El espacio</span>
+            <h2 class="t-display" style="margin:0;">Un lugar para<br>bajar el ritmo.</h2>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CARTA PREVIEW -->
+  <section class="section">
+    <div class="container">
+      <div class="section__header" data-reveal>
+        <span class="t-label section__kicker">La carta</span>
+        <h2 class="t-display section__title">Cada bebida, a su ritmo.</h2>
+      </div>
+
+      <div class="carta-preview" data-reveal>
+        <a class="carta-preview__item" href="carta.html">
+          <span class="carta-preview__index">I</span>
+          <span class="t-headline carta-preview__name">Espresso</span>
+          <span class="t-body-md carta-preview__desc">Espresso, doppio, macchiato, cortado, flat white y más.</span>
+        </a>
+        <a class="carta-preview__item" href="carta.html">
+          <span class="carta-preview__index">II</span>
+          <span class="t-headline carta-preview__name">Filter</span>
+          <span class="t-body-md carta-preview__desc">V60, batch brew, aeropress y cold brew.</span>
+        </a>
+        <a class="carta-preview__item" href="carta.html">
+          <span class="carta-preview__index">III</span>
+          <span class="t-headline carta-preview__name">Signature</span>
+          <span class="t-body-md carta-preview__desc">Nuestras recetas de temporada, en carta limitada.</span>
+        </a>
+        <a class="carta-preview__item" href="carta.html">
+          <span class="carta-preview__index">IV</span>
+          <span class="t-headline carta-preview__name">Bakery</span>
+          <span class="t-body-md carta-preview__desc">Croissant, cinnamon roll, banana bread y más.</span>
+        </a>
+      </div>
+
+      <div style="margin-top:48px;">
+        <a class="btn btn--secondary" href="carta.html">Ver carta</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- HISTORIA -->
+  <section class="section section--sand">
+    <div class="container">
+      <div class="feature-block feature-block--reverse">
+        <div class="feature-block__media media-zoom" data-reveal>
+          <div class="photo" style="--ratio:4/5;">
+            <img src="assets/images/founders-working.jpg" alt="Los dos fundadores de BRUMA trabajando juntos detrás de la barra" loading="lazy">
+          </div>
+        </div>
+        <div class="feature-block__body" data-reveal>
+          <span class="t-label section__kicker">Nuestra historia</span>
+          <h2 class="t-display">Dos amigos. Una obsesión por el café.</h2>
+          <p class="t-body-lg t-muted">
+            BRUMA nació en 2022 de una amistad y una idea compartida. Uno se especializó en café y
+            tostado; el otro, en hospitalidad y espacio. En 2024, esa idea abrió sus puertas en Barcelona.
+          </p>
+          <a class="btn btn--primary" href="nosotros.html">Conoce nuestra historia</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- GALERÍA -->
+  <section class="section">
+    <div class="container">
+      <div class="section__header" data-reveal>
+        <span class="t-label section__kicker">Galería</span>
+        <h2 class="t-display section__title">Momentos BRUMA</h2>
+      </div>
+
+      <div class="gallery" data-reveal>
+        <figure class="gallery__item gallery__item--wide media-zoom">
+          <div class="photo"><img src="assets/images/bar-wide.jpg" alt="La barra de café de BRUMA" loading="lazy"></div>
+        </figure>
+        <figure class="gallery__item media-zoom">
+          <div class="photo"><img src="assets/images/roastery-wide.jpg" alt="Obrador de tueste de BRUMA" loading="lazy"></div>
+        </figure>
+        <figure class="gallery__item media-zoom">
+          <div class="photo"><img src="assets/images/product-brazil.jpg" alt="Bolsa de café BRUMA de origen Brasil" loading="lazy"></div>
+        </figure>
+        <figure class="gallery__item media-zoom">
+          <div class="photo"><img src="assets/images/facade-exterior.jpg" srcset="assets/images/facade-exterior-mobile.jpg 750w, assets/images/facade-exterior.jpg 1376w" sizes="(min-width: 700px) 25vw, 50vw" alt="Fachada de BRUMA en Barcelona" loading="lazy"></div>
+        </figure>
+        <figure class="gallery__item gallery__item--wide media-zoom">
+          <div class="photo"><img src="assets/images/founders-portrait.jpg" alt="Los dos fundadores de BRUMA detrás de la barra" loading="lazy"></div>
+        </figure>
+      </div>
+    </div>
+  </section>
+
+  <!-- VISÍTANOS -->
+  <section class="section section--sand">
+    <div class="container">
+      <div class="visit">
+        <div class="visit__info" data-reveal>
+          <span class="t-label section__kicker">Visítanos</span>
+          <h2 class="t-display">Barcelona</h2>
+
+          <dl>
+            <div class="visit__detail">
+              <dt class="t-label">Ubicación</dt>
+              <dd class="t-body-lg">Barcelona · España</dd>
+              <dd class="t-label t-muted">Ubicación conceptual</dd>
+            </div>
+            <div class="visit__detail">
+              <dt class="t-label">Horario</dt>
+              <dd class="t-body-lg">Próximamente</dd>
+            </div>
+          </dl>
+
+          <a class="btn btn--primary" href="visitanos.html">Conoce el espacio</a>
+        </div>
+        <div class="visit__map" data-reveal>
+          <div class="placeholder" style="--ratio:4/3;">
+            <p class="t-label placeholder__label">Ubicación conceptual<br>Barcelona, España</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="footer">
+  <div class="container">
+    <div class="grid-12">
+      <div style="grid-column: 1 / -1;">
+        <p class="footer__brand">BRUMA</p>
+        <p class="t-label t-muted footer__descriptor">Specialty Coffee · Barcelona</p>
+        <p class="t-editorial footer__claim">El café, sin prisa.</p>
+        <p class="t-label t-muted" style="margin-top:12px;">BRUMA — Specialty Coffee Concept</p>
+      </div>
+    </div>
+
+    <div class="grid-12" style="margin-top:56px;">
+      <div style="grid-column: 1 / -1;">
+        <p class="t-label footer__col-title">Navegación</p>
+        <nav class="footer__links" aria-label="Enlaces del pie de página">
+          <a class="link-underline t-body-md" href="cafe.html">Nuestro café</a>
+          <a class="link-underline t-body-md" href="carta.html">Carta</a>
+          <a class="link-underline t-body-md" href="tienda.html">Tienda</a>
+          <a class="link-underline t-body-md" href="nosotros.html">Nosotros</a>
+          <a class="link-underline t-body-md" href="visitanos.html">Visítanos</a>
+        </nav>
+      </div>
+    </div>
+
+    <div class="footer__bottom">
+      <p class="t-body-md">© 2026 BRUMA Barcelona. El café, sin prisa.</p>
+      <nav aria-label="Enlaces legales y contacto">
+        <span class="t-body-md t-muted" style="margin-right:20px;">Instagram · Próximamente</span>
+        <span class="t-body-md t-muted" style="margin-right:20px;">Contacto · Próximamente</span>
+        <a class="link-underline t-body-md" href="proyecto.html">El proyecto</a>
+      </nav>
+    </div>
+  </div>
+</footer>
+
+<script src="js/script.js"></script>
+</body>
+</html>

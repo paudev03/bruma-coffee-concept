@@ -1,0 +1,208 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Tienda — BRUMA | Café en grano tostado en Barcelona</title>
+<meta name="description" content="Compra café de especialidad en grano, tostado en pequeños lotes en Barcelona. BRUMA House Blend, Colombia, Ethiopia, Brazil y microlotes de temporada.">
+<!-- Dominio placeholder: actualizar canonical, og:image, sitemap.xml y robots.txt con el dominio real antes de publicar -->
+<link rel="canonical" href="https://bruma-barcelona.example/tienda.html">
+
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="BRUMA">
+<meta property="og:title" content="Tienda — BRUMA">
+<meta property="og:description" content="Café en grano de especialidad, tostado en pequeños lotes en Barcelona.">
+<meta property="og:image" content="assets/images/og-cover.jpg">
+<meta property="og:locale" content="es_ES">
+<meta name="twitter:card" content="summary_large_image">
+
+<link rel="icon" type="image/svg+xml" href="assets/icons/favicon.svg">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<a class="skip-link" href="#main">Saltar al contenido</a>
+
+<header class="header">
+  <div class="container header__bar">
+    <a class="header__logo" href="index.html">BRUMA</a>
+
+    <nav class="header__nav" aria-label="Navegación principal">
+      <a class="t-nav" href="index.html">Inicio</a>
+      <a class="t-nav" href="cafe.html">Café</a>
+      <a class="t-nav" href="carta.html">Carta</a>
+      <a class="t-nav" href="tienda.html" aria-current="page">Tienda</a>
+      <a class="t-nav" href="nosotros.html">Nosotros</a>
+      <a class="t-nav" href="visitanos.html">Visítanos</a>
+    </nav>
+
+    <div class="header__actions">
+      <button type="button" class="icon-btn" data-cart-open aria-label="Ver carrito">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true">
+          <path d="M6 8h12l-1 12H7L6 8Z" stroke-linejoin="round"/>
+          <path d="M9 8V6a3 3 0 0 1 6 0v2" stroke-linecap="round"/>
+        </svg>
+        <span class="cart-badge" data-cart-count hidden>0</span>
+      </button>
+      <button class="icon-btn menu-toggle" type="button" data-menu-open aria-expanded="false" aria-controls="mobile-menu" aria-label="Abrir menú">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true">
+          <path d="M4 7h16M4 12h16M4 17h16" stroke-linecap="round"/>
+        </svg>
+      </button>
+    </div>
+  </div>
+</header>
+
+<div class="mobile-menu" id="mobile-menu">
+  <button class="icon-btn mobile-menu__close" type="button" data-menu-close aria-label="Cerrar menú">
+    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true">
+      <path d="M6 6l12 12M18 6L6 18" stroke-linecap="round"/>
+    </svg>
+  </button>
+  <nav class="mobile-menu__list" aria-label="Navegación móvil">
+    <a href="index.html">Inicio</a>
+    <a href="cafe.html">Café</a>
+    <a href="carta.html">Carta</a>
+    <a href="tienda.html" aria-current="page">Tienda</a>
+    <a href="nosotros.html">Nosotros</a>
+    <a href="visitanos.html">Visítanos</a>
+  </nav>
+</div>
+
+<main id="main">
+
+  <!-- HERO -->
+  <section class="hero hero--page" style="min-height:56vh;">
+    <div class="hero__media">
+      <div class="photo">
+        <img src="assets/images/coffee-beans-wide.jpg" alt="Granos de café de especialidad recién tostados por BRUMA" loading="eager">
+      </div>
+    </div>
+    <div class="hero__scrim" aria-hidden="true"></div>
+    <div class="hero__content">
+      <span class="t-label section__kicker">Tienda</span>
+      <h1 class="t-display">Café para llevar a casa.</h1>
+      <p class="t-body-lg t-muted hero__sub">
+        Tostamos en pequeños lotes aquí en Barcelona. Elige un origen y prepáralo a tu ritmo.
+      </p>
+    </div>
+  </section>
+
+  <!-- FILOSOFÍA -->
+  <section class="section intro">
+    <div class="container grid-12">
+      <h2 class="t-display intro__title" data-reveal>No es un<br>commodity.</h2>
+      <p class="t-body-lg t-muted intro__text" data-reveal>
+        Cada bolsa que sale de BRUMA fue seleccionada por su origen, catada antes de decidir si
+        entraba en nuestro catálogo, y tostada en un lote pequeño para que llegue a tu casa con el
+        mismo cuidado con el que la servimos en barra.
+      </p>
+    </div>
+  </section>
+
+  <!-- PRODUCTO DESTACADO -->
+  <section class="section section--sand" id="featured-product">
+    <div class="container" id="featured-slot" data-reveal>
+      <!-- Renderizado por js/cart.js a partir de js/products.js -->
+    </div>
+  </section>
+
+  <!-- CATÁLOGO -->
+  <section class="section">
+    <div class="container">
+      <div class="section__header" data-reveal>
+        <span class="t-label section__kicker">Catálogo</span>
+        <h2 class="t-display section__title">Nuestros orígenes</h2>
+      </div>
+
+      <div class="shop-filters" data-filters role="group" aria-label="Filtrar por categoría">
+        <button type="button" data-filter="all" aria-pressed="true">Todos</button>
+        <button type="button" data-filter="blends" aria-pressed="false">Blends</button>
+        <button type="button" data-filter="origen-unico" aria-pressed="false">Origen único</button>
+        <button type="button" data-filter="microlotes" aria-pressed="false">Microlotes</button>
+      </div>
+
+      <div id="catalog-list" data-reveal>
+        <!-- Renderizado por js/cart.js a partir de js/products.js -->
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="footer">
+  <div class="container">
+    <div class="grid-12">
+      <div style="grid-column: 1 / -1;">
+        <p class="footer__brand">BRUMA</p>
+        <p class="t-label t-muted footer__descriptor">Specialty Coffee · Barcelona</p>
+        <p class="t-editorial footer__claim">El café, sin prisa.</p>
+        <p class="t-label t-muted" style="margin-top:12px;">BRUMA — Specialty Coffee Concept</p>
+      </div>
+    </div>
+
+    <div class="grid-12" style="margin-top:56px;">
+      <div style="grid-column: 1 / -1;">
+        <p class="t-label footer__col-title">Navegación</p>
+        <nav class="footer__links" aria-label="Enlaces del pie de página">
+          <a class="link-underline t-body-md" href="cafe.html">Nuestro café</a>
+          <a class="link-underline t-body-md" href="carta.html">Carta</a>
+          <a class="link-underline t-body-md" href="tienda.html">Tienda</a>
+          <a class="link-underline t-body-md" href="nosotros.html">Nosotros</a>
+          <a class="link-underline t-body-md" href="visitanos.html">Visítanos</a>
+        </nav>
+      </div>
+    </div>
+
+    <div class="footer__bottom">
+      <p class="t-body-md">© 2026 BRUMA Barcelona. El café, sin prisa.</p>
+      <nav aria-label="Enlaces legales y contacto">
+        <span class="t-body-md t-muted" style="margin-right:20px;">Instagram · Próximamente</span>
+        <span class="t-body-md t-muted" style="margin-right:20px;">Contacto · Próximamente</span>
+        <a class="link-underline t-body-md" href="proyecto.html">El proyecto</a>
+      </nav>
+    </div>
+  </div>
+</footer>
+
+<!-- Overlay compartido por los tres paneles -->
+<div class="panel-overlay"></div>
+
+<!-- Panel: detalle de producto -->
+<div class="panel panel--wide" id="panel-product" role="dialog" aria-modal="true" aria-labelledby="panel-product-title" aria-hidden="true">
+  <div class="panel__header">
+    <span class="t-headline" id="panel-product-title">Detalle del café</span>
+    <button type="button" class="icon-btn" data-panel-close aria-label="Cerrar detalle">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18" stroke-linecap="round"/></svg>
+    </button>
+  </div>
+  <div class="panel__body" id="panel-product-body"></div>
+</div>
+
+<!-- Panel: cesta -->
+<div class="panel" id="panel-cart" role="dialog" aria-modal="true" aria-labelledby="panel-cart-title" aria-hidden="true">
+  <div class="panel__header">
+    <span class="t-headline" id="panel-cart-title">Tu cesta</span>
+    <button type="button" class="icon-btn" data-panel-close aria-label="Cerrar cesta">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18" stroke-linecap="round"/></svg>
+    </button>
+  </div>
+  <div class="panel__body" id="panel-cart-body"></div>
+  <div class="panel__footer" id="panel-cart-footer"></div>
+</div>
+
+<!-- Panel: checkout -->
+<div class="panel panel--wide" id="panel-checkout" role="dialog" aria-modal="true" aria-labelledby="panel-checkout-title" aria-hidden="true">
+  <div class="panel__header">
+    <span class="t-headline" id="panel-checkout-title">Finalizar compra</span>
+    <button type="button" class="icon-btn" data-panel-close aria-label="Cerrar checkout">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18" stroke-linecap="round"/></svg>
+    </button>
+  </div>
+  <div class="panel__body" id="panel-checkout-body"></div>
+</div>
+
+<script src="js/script.js"></script>
+<script src="js/products.js"></script>
+<script src="js/cart.js"></script>
+</body>
+</html>

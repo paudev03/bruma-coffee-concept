@@ -1,0 +1,367 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Carta — BRUMA | Espresso, filtro, signature y más</title>
+<meta name="description" content="La carta de BRUMA: espresso bar, filter coffee, signature coffee, bebidas sin café, bakery y food. Café de especialidad en Barcelona.">
+<!-- Dominio placeholder: actualizar canonical, og:image, sitemap.xml y robots.txt con el dominio real antes de publicar -->
+<link rel="canonical" href="https://bruma-barcelona.example/carta.html">
+
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="BRUMA">
+<meta property="og:title" content="Carta — BRUMA">
+<meta property="og:description" content="Espresso, filtro, signature, sin café, bakery y food. La carta completa de BRUMA, café de especialidad en Barcelona.">
+<meta property="og:image" content="assets/images/og-cover.jpg">
+<meta property="og:locale" content="es_ES">
+<meta name="twitter:card" content="summary_large_image">
+
+<link rel="icon" type="image/svg+xml" href="assets/icons/favicon.svg">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<a class="skip-link" href="#main">Saltar al contenido</a>
+
+<header class="header">
+  <div class="container header__bar">
+    <a class="header__logo" href="index.html">BRUMA</a>
+
+    <nav class="header__nav" aria-label="Navegación principal">
+      <a class="t-nav" href="index.html">Inicio</a>
+      <a class="t-nav" href="cafe.html">Café</a>
+      <a class="t-nav" href="carta.html" aria-current="page">Carta</a>
+      <a class="t-nav" href="tienda.html">Tienda</a>
+      <a class="t-nav" href="nosotros.html">Nosotros</a>
+      <a class="t-nav" href="visitanos.html">Visítanos</a>
+    </nav>
+
+    <div class="header__actions">
+      <a class="icon-btn" href="tienda.html" aria-label="Ver carrito">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true">
+          <path d="M6 8h12l-1 12H7L6 8Z" stroke-linejoin="round"/>
+          <path d="M9 8V6a3 3 0 0 1 6 0v2" stroke-linecap="round"/>
+        </svg>
+      </a>
+      <button class="icon-btn menu-toggle" type="button" data-menu-open aria-expanded="false" aria-controls="mobile-menu" aria-label="Abrir menú">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true">
+          <path d="M4 7h16M4 12h16M4 17h16" stroke-linecap="round"/>
+        </svg>
+      </button>
+    </div>
+  </div>
+</header>
+
+<div class="mobile-menu" id="mobile-menu">
+  <button class="icon-btn mobile-menu__close" type="button" data-menu-close aria-label="Cerrar menú">
+    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true">
+      <path d="M6 6l12 12M18 6L6 18" stroke-linecap="round"/>
+    </svg>
+  </button>
+  <nav class="mobile-menu__list" aria-label="Navegación móvil">
+    <a href="index.html">Inicio</a>
+    <a href="cafe.html">Café</a>
+    <a href="carta.html" aria-current="page">Carta</a>
+    <a href="tienda.html">Tienda</a>
+    <a href="nosotros.html">Nosotros</a>
+    <a href="visitanos.html">Visítanos</a>
+  </nav>
+</div>
+
+<main id="main">
+
+  <!-- HERO DE PÁGINA -->
+  <section class="hero hero--page" style="min-height:48vh;">
+    <div class="hero__media">
+      <div class="photo" style="--photo-position: 20% center;">
+        <img src="assets/images/bar-wide.jpg" alt="La barra de café de BRUMA con la máquina de espresso y el molino" loading="eager">
+      </div>
+    </div>
+    <div class="hero__scrim" aria-hidden="true"></div>
+    <div class="hero__content">
+      <span class="t-label section__kicker">La carta</span>
+      <h1 class="t-display">Cada taza, con intención.</h1>
+      <p class="t-body-lg t-muted hero__sub">
+        Espresso, filtro y recetas propias — preparados con el mismo cuidado con el que
+        seleccionamos y tostamos cada origen.
+      </p>
+    </div>
+  </section>
+
+  <!-- SUB-NAVEGACIÓN POR CATEGORÍAS -->
+  <nav class="subnav" data-subnav aria-label="Categorías de la carta">
+    <div class="container subnav__list">
+      <a class="t-nav" href="#espresso-bar">Espresso Bar</a>
+      <a class="t-nav" href="#filter-coffee">Filter Coffee</a>
+      <a class="t-nav" href="#signature-coffee">Signature Coffee</a>
+      <a class="t-nav" href="#sin-cafe">Sin Café</a>
+      <a class="t-nav" href="#bakery">Bakery</a>
+      <a class="t-nav" href="#food">Food</a>
+    </div>
+  </nav>
+
+  <div class="container">
+
+    <!-- I. ESPRESSO BAR -->
+    <section class="menu-category" id="espresso-bar" data-reveal>
+      <div class="menu-category__grid">
+        <div class="menu-category__head-inner">
+          <span class="menu-category__number">I</span>
+          <h2 class="t-display">Espresso Bar</h2>
+          <p class="t-body-md t-muted menu-category__desc">Intensidad clásica, extracciones precisas.</p>
+        </div>
+        <div class="menu-list">
+          <div class="menu-item">
+            <div class="menu-item__info"><span class="t-headline menu-item__name">Espresso</span></div>
+            <span class="menu-item__price">2,50 €</span>
+          </div>
+          <div class="menu-item">
+            <div class="menu-item__info"><span class="t-headline menu-item__name">Doppio</span></div>
+            <span class="menu-item__price">3,00 €</span>
+          </div>
+          <div class="menu-item">
+            <div class="menu-item__info"><span class="t-headline menu-item__name">Macchiato</span></div>
+            <span class="menu-item__price">2,90 €</span>
+          </div>
+          <div class="menu-item">
+            <div class="menu-item__info"><span class="t-headline menu-item__name">Cortado</span></div>
+            <span class="menu-item__price">3,20 €</span>
+          </div>
+          <div class="menu-item">
+            <div class="menu-item__info"><span class="t-headline menu-item__name">Americano</span></div>
+            <span class="menu-item__price">3,20 €</span>
+          </div>
+          <div class="menu-item">
+            <div class="menu-item__info"><span class="t-headline menu-item__name">Cappuccino</span></div>
+            <span class="menu-item__price">3,60 €</span>
+          </div>
+          <div class="menu-item">
+            <div class="menu-item__info"><span class="t-headline menu-item__name">Flat White</span></div>
+            <span class="menu-item__price">3,90 €</span>
+          </div>
+          <div class="menu-item">
+            <div class="menu-item__info"><span class="t-headline menu-item__name">Latte</span></div>
+            <span class="menu-item__price">3,90 €</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- II. FILTER COFFEE -->
+    <section class="menu-category" id="filter-coffee" data-reveal>
+      <div class="menu-category__grid">
+        <div class="menu-category__head-inner">
+          <span class="menu-category__number">II</span>
+          <h2 class="t-display">Filter Coffee</h2>
+          <p class="t-body-md t-muted menu-category__desc">Extracciones lentas, un origen a la vez.</p>
+        </div>
+        <div class="menu-list">
+          <div class="menu-item">
+            <div class="menu-item__info">
+              <span class="t-headline menu-item__name">V60</span>
+              <span class="t-body-md t-muted menu-item__desc">Un solo origen, a elegir en barra.</span>
+            </div>
+            <span class="menu-item__price">4,20 €</span>
+          </div>
+          <div class="menu-item">
+            <div class="menu-item__info"><span class="t-headline menu-item__name">Batch Brew</span></div>
+            <span class="menu-item__price">3,20 €</span>
+          </div>
+          <div class="menu-item">
+            <div class="menu-item__info"><span class="t-headline menu-item__name">Aeropress</span></div>
+            <span class="menu-item__price">4,20 €</span>
+          </div>
+          <div class="menu-item">
+            <div class="menu-item__info"><span class="t-headline menu-item__name">Cold Brew</span></div>
+            <span class="menu-item__price">4,50 €</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- III. SIGNATURE COFFEE -->
+    <section class="menu-category" id="signature-coffee" data-reveal>
+      <div class="menu-category__grid">
+        <div class="menu-category__head-inner">
+          <span class="menu-category__number">III</span>
+          <h2 class="t-display">Signature Coffee</h2>
+          <p class="t-body-md t-muted menu-category__desc">Recetas propias, de temporada.</p>
+        </div>
+        <div class="menu-list">
+          <div class="menu-item">
+            <div class="menu-item__info">
+              <span class="t-headline menu-item__name">Bruma Tonic</span>
+              <span class="t-body-md t-muted menu-item__desc">Espresso, tónica cítrica, hielo.</span>
+            </div>
+            <span class="menu-item__price">4,80 €</span>
+          </div>
+          <div class="menu-item">
+            <div class="menu-item__info">
+              <span class="t-headline menu-item__name">Honey Latte</span>
+              <span class="t-body-md t-muted menu-item__desc">Doble espresso, leche vainillada, miel de flores.</span>
+            </div>
+            <span class="menu-item__price">4,50 €</span>
+          </div>
+          <div class="menu-item">
+            <div class="menu-item__info">
+              <span class="t-headline menu-item__name">Orange Cascara</span>
+              <span class="t-body-md t-muted menu-item__desc">Cáscara de café, naranja, canela.</span>
+            </div>
+            <span class="menu-item__price">4,50 €</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- IV. SIN CAFÉ -->
+    <section class="menu-category" id="sin-cafe" data-reveal>
+      <div class="menu-category__grid">
+        <div class="menu-category__head-inner">
+          <span class="menu-category__number">IV</span>
+          <h2 class="t-display">Sin Café</h2>
+          <p class="t-body-md t-muted menu-category__desc">Para quien prefiere bajar el ritmo de otra forma.</p>
+        </div>
+        <div class="menu-list">
+          <div class="menu-item">
+            <div class="menu-item__info"><span class="t-headline menu-item__name">Matcha Latte</span></div>
+            <span class="menu-item__price">4,20 €</span>
+          </div>
+          <div class="menu-item">
+            <div class="menu-item__info"><span class="t-headline menu-item__name">Chai Latte</span></div>
+            <span class="menu-item__price">4,00 €</span>
+          </div>
+          <div class="menu-item">
+            <div class="menu-item__info"><span class="t-headline menu-item__name">Chocolate BRUMA</span></div>
+            <span class="menu-item__price">3,80 €</span>
+          </div>
+          <div class="menu-item">
+            <div class="menu-item__info"><span class="t-headline menu-item__name">Té de temporada</span></div>
+            <span class="menu-item__price">3,20 €</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- V. BAKERY -->
+    <section class="menu-category" id="bakery" data-reveal>
+      <div class="menu-category__grid">
+        <div class="menu-category__head-inner">
+          <span class="menu-category__number">V</span>
+          <h2 class="t-display">Bakery</h2>
+          <p class="t-body-md t-muted menu-category__desc">Horneado cada mañana.</p>
+        </div>
+        <div class="menu-list">
+          <div class="menu-item">
+            <div class="menu-item__info"><span class="t-headline menu-item__name">Croissant</span></div>
+            <span class="menu-item__price">2,80 €</span>
+          </div>
+          <div class="menu-item">
+            <div class="menu-item__info"><span class="t-headline menu-item__name">Pain au chocolat</span></div>
+            <span class="menu-item__price">3,00 €</span>
+          </div>
+          <div class="menu-item">
+            <div class="menu-item__info"><span class="t-headline menu-item__name">Cinnamon Roll</span></div>
+            <span class="menu-item__price">3,50 €</span>
+          </div>
+          <div class="menu-item">
+            <div class="menu-item__info"><span class="t-headline menu-item__name">Banana Bread</span></div>
+            <span class="menu-item__price">3,20 €</span>
+          </div>
+          <div class="menu-item">
+            <div class="menu-item__info"><span class="t-headline menu-item__name">Cookie</span></div>
+            <span class="menu-item__price">2,50 €</span>
+          </div>
+          <div class="menu-item">
+            <div class="menu-item__info"><span class="t-headline menu-item__name">Tarta del día</span></div>
+            <span class="menu-item__price">4,20 €</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- VI. FOOD -->
+    <section class="menu-category" id="food" data-reveal>
+      <div class="menu-category__grid">
+        <div class="menu-category__head-inner">
+          <span class="menu-category__number">VI</span>
+          <h2 class="t-display">Food</h2>
+          <p class="t-body-md t-muted menu-category__desc">Selección breve, pensada para acompañar.</p>
+        </div>
+        <div class="menu-list">
+          <div class="menu-item">
+            <div class="menu-item__info">
+              <span class="t-headline menu-item__name">Tostada de aguacate</span>
+              <span class="t-body-md t-muted menu-item__desc">Masa madre, aguacate, sal Maldon.</span>
+            </div>
+            <span class="menu-item__price">6,50 €</span>
+          </div>
+          <div class="menu-item">
+            <div class="menu-item__info">
+              <span class="t-headline menu-item__name">Yogur con granola</span>
+              <span class="t-body-md t-muted menu-item__desc">Yogur griego, granola BRUMA, fruta de temporada.</span>
+            </div>
+            <span class="menu-item__price">5,50 €</span>
+          </div>
+          <div class="menu-item">
+            <div class="menu-item__info"><span class="t-headline menu-item__name">Focaccia del día</span></div>
+            <span class="menu-item__price">5,80 €</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+  </div>
+
+  <!-- CTA FINAL -->
+  <section class="section section--espresso" style="margin-top:var(--section-gap);">
+    <div class="container cta-band">
+      <span class="t-label section__kicker">Café en grano</span>
+      <h2 class="t-display cta-band__title">¿Prefieres prepararlo en casa?</h2>
+      <p class="t-body-lg cta-band__text">
+        Nuestros orígenes también están disponibles en grano, recién tostados en Barcelona.
+      </p>
+      <div class="cta-band__actions">
+        <a class="btn btn--on-dark" href="tienda.html">Ir a la tienda</a>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="footer">
+  <div class="container">
+    <div class="grid-12">
+      <div style="grid-column: 1 / -1;">
+        <p class="footer__brand">BRUMA</p>
+        <p class="t-label t-muted footer__descriptor">Specialty Coffee · Barcelona</p>
+        <p class="t-editorial footer__claim">El café, sin prisa.</p>
+        <p class="t-label t-muted" style="margin-top:12px;">BRUMA — Specialty Coffee Concept</p>
+      </div>
+    </div>
+
+    <div class="grid-12" style="margin-top:56px;">
+      <div style="grid-column: 1 / -1;">
+        <p class="t-label footer__col-title">Navegación</p>
+        <nav class="footer__links" aria-label="Enlaces del pie de página">
+          <a class="link-underline t-body-md" href="cafe.html">Nuestro café</a>
+          <a class="link-underline t-body-md" href="carta.html">Carta</a>
+          <a class="link-underline t-body-md" href="tienda.html">Tienda</a>
+          <a class="link-underline t-body-md" href="nosotros.html">Nosotros</a>
+          <a class="link-underline t-body-md" href="visitanos.html">Visítanos</a>
+        </nav>
+      </div>
+    </div>
+
+    <div class="footer__bottom">
+      <p class="t-body-md">© 2026 BRUMA Barcelona. El café, sin prisa.</p>
+      <nav aria-label="Enlaces legales y contacto">
+        <span class="t-body-md t-muted" style="margin-right:20px;">Instagram · Próximamente</span>
+        <span class="t-body-md t-muted" style="margin-right:20px;">Contacto · Próximamente</span>
+        <a class="link-underline t-body-md" href="proyecto.html">El proyecto</a>
+      </nav>
+    </div>
+  </div>
+</footer>
+
+<script src="js/script.js"></script>
+</body>
+</html>
